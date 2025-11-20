@@ -1,3 +1,6 @@
+
+Sales Analysis Project Link: https://app.powerbi.com/links/vkYk5FFDs3?ctid=e408812f-66d9-44bc-8c97-c834ca4e5fca&pbi_source=linkShare
+
 📊 Sales Analysis Power BI Dashboard
 
 A comprehensive Sales Analytics Dashboard built using Power BI to analyze customer behavior, product performance, promotional impact, and long-term sales trends. This dashboard provides business insights with interactive visuals, DAX calculations, filters, and data modeling best practices.
